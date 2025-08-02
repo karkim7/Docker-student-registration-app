@@ -21,10 +21,23 @@ A lightweight **student registration system** built with HTML/CSS and containeri
 
 ---
 
+#Build The Docker
+docker build -t student-registration-app .
+
 ##  How to Run  
+docker run -d -p 8080:80 --name student-app student-registration-app
 
 ### Prerequisites  
+
 - Docker installed ([Download Docker](https://www.docker.com/products/docker-desktop))  
- 
+ student-app/
+├── index.html          # Frontend form (HTML)
+├── style.css           # Styling (CSS)
+├── Dockerfile          # Docker configuration
+└── README.md           # This file
+
+
+
+
 
 Docker Hub username:maheshk77
